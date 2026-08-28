@@ -1,0 +1,6 @@
+{
+  "name": "Souqello - Moroccan E-Commerce Redesign",
+  "description": "High-converting Moroccan e-commerce product page redesign with 1-click Cash on Delivery (COD), WhatsApp checkout, multi-language support (French/Arabic/English), and expert CRO recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
